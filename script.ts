@@ -1,10 +1,4 @@
-import { prisma } from "./src/lib/prisma.js";
-
-await prisma.course.create({
-  data: {
-    id: 4,
-    name: "MCA",
-  },
-});
-
-await prisma.$disconnect();
+import "dotenv/config";
+import { qdrantClient } from "./src/lib/qdrant.js";
+import { initQdrant } from "./src/utils/qdrant-init.js";
+await initQdrant();

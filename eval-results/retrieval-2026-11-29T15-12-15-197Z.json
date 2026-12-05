@@ -1,0 +1,5044 @@
+[
+  {
+    "id": "exam-001",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "What is the last date to submit the examination form without a late fee?",
+    "answerable": true,
+    "topScore": 0.751,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "The last date for submission without late fee is 25 November 2026.",
+        "supporting_chunks": [
+          2,
+          3,
+          10
+        ],
+        "firstRank": 2
+      }
+    ],
+    "recallAtK": {
+      "1": 0,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 0.5,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.751,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 2,
+        "score": 0.74,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 3,
+        "score": 0.716,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 4,
+        "score": 0.714,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 5,
+        "score": 0.705,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 6,
+        "score": 0.697,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 7,
+        "score": 0.692,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 8,
+        "score": 0.682,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 9,
+        "score": 0.669,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 10,
+        "score": 0.656,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      }
+    ]
+  },
+  {
+    "id": "exam-002",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "When does the online examination form submission start?",
+    "answerable": true,
+    "topScore": 0.718,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Online examination form submission starts on 15 November 2026.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      }
+    ],
+    "recallAtK": {
+      "1": 0,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 0.5,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.718,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 2,
+        "score": 0.708,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 3,
+        "score": 0.705,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 4,
+        "score": 0.705,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 5,
+        "score": 0.701,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 6,
+        "score": 0.683,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 7,
+        "score": 0.67,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 8,
+        "score": 0.668,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 9,
+        "score": 0.666,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 10,
+        "score": 0.663,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      }
+    ]
+  },
+  {
+    "id": "exam-003",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "What is the examination fee for an undergraduate regular student?",
+    "answerable": true,
+    "topScore": 0.771,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Undergraduate – Regular Examination fee is ₹1,200",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.771,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.718,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 3,
+        "score": 0.687,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 4,
+        "score": 0.679,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 5,
+        "score": 0.672,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 6,
+        "score": 0.665,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 7,
+        "score": 0.66,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 8,
+        "score": 0.657,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 9,
+        "score": 0.656,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 10,
+        "score": 0.654,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      }
+    ]
+  },
+  {
+    "id": "exam-004",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "How much is the fee for a backlog examination?",
+    "answerable": true,
+    "topScore": 0.77,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Backlog examination fee is ₹800 per subject",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "The backlog examination fee is charged on a per-subject basis",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.77,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.663,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 3,
+        "score": 0.659,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 4,
+        "score": 0.648,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 5,
+        "score": 0.639,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 6,
+        "score": 0.636,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 7,
+        "score": 0.627,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 8,
+        "score": 0.627,
+        "chunkIndex": 2,
+        "preview": "sity The examinations will be conducted at designated examination centres approved by the university. Students must carry their valid hall tickets and college i"
+      },
+      {
+        "rank": 9,
+        "score": 0.627,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 10,
+        "score": 0.626,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      }
+    ]
+  },
+  {
+    "id": "exam-005",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "How should I pay my examination fees?",
+    "answerable": true,
+    "topScore": 0.706,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Payment must be made through the university's authorized online payment gateway.",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Students should not pay through unauthorized websites.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Students should not pay through third‑party applications.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Students should not pay through individuals claiming to represent the university.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.706,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 2,
+        "score": 0.691,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 3,
+        "score": 0.681,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 4,
+        "score": 0.651,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 5,
+        "score": 0.649,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 6,
+        "score": 0.631,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 7,
+        "score": 0.63,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 8,
+        "score": 0.625,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 9,
+        "score": 0.622,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 10,
+        "score": 0.612,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      }
+    ]
+  },
+  {
+    "id": "exam-006",
+    "category": "factual",
+    "difficulty": "medium",
+    "question": "At what point is my examination form considered successfully submitted?",
+    "answerable": true,
+    "topScore": 0.725,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Examination form considered successfully submitted only after payment transaction is completed",
+        "supporting_chunks": [
+          2,
+          3
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "System generates a payment receipt",
+        "supporting_chunks": [
+          3
+        ],
+        "firstRank": 3
+      }
+    ],
+    "recallAtK": {
+      "1": 0,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 0.5,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.725,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 2,
+        "score": 0.717,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 3,
+        "score": 0.712,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 4,
+        "score": 0.698,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 5,
+        "score": 0.687,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 6,
+        "score": 0.677,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 7,
+        "score": 0.675,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 8,
+        "score": 0.665,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 9,
+        "score": 0.664,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 10,
+        "score": 0.663,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      }
+    ]
+  },
+  {
+    "id": "exam-007",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "What do I need to log in to the examination portal to fill the form?",
+    "answerable": true,
+    "topScore": 0.735,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Students must log in using university-provided student credentials.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Students must enter a valid PRN (Permanent Registration Number).",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Students must enter other required authentication details.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.735,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 2,
+        "score": 0.673,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 3,
+        "score": 0.655,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 4,
+        "score": 0.647,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 5,
+        "score": 0.64,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 6,
+        "score": 0.632,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 7,
+        "score": 0.629,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 8,
+        "score": 0.629,
+        "chunkIndex": 16,
+        "preview": "ollow the steps below to submit their scholarship applications. Step 1: Visit the Scholarship Portal Visit the official university website and navigate to the S"
+      },
+      {
+        "rank": 9,
+        "score": 0.625,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 10,
+        "score": 0.624,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      }
+    ]
+  },
+  {
+    "id": "exam-008",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "Which documents might I have to upload while submitting the exam form?",
+    "answerable": true,
+    "topScore": 0.72,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Recent passport-size photograph may be required.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Student identity card may be required.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Previous semester marksheet may be required, wherever applicable.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Relevant eligibility or exemption documents may be required, and all uploads must be clear and legible.",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 0.25,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.72,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 2,
+        "score": 0.717,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 3,
+        "score": 0.669,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 4,
+        "score": 0.667,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 5,
+        "score": 0.666,
+        "chunkIndex": 15,
+        "preview": "issued by a competent authority, wherever applicable. 9. Caste or category certificate, wherever applicable under the selected scheme. 10. Disability certificat"
+      },
+      {
+        "rank": 6,
+        "score": 0.66,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 7,
+        "score": 0.653,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 8,
+        "score": 0.653,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 9,
+        "score": 0.65,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 10,
+        "score": 0.644,
+        "chunkIndex": 17,
+        "preview": "unt details. Students must verify the information before proceeding. Step 5: Upload Supporting Documents Upload all documents applicable to the selected scholar"
+      }
+    ]
+  },
+  {
+    "id": "exam-009",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "How early should I reach the examination centre before the exam starts?",
+    "answerable": true,
+    "topScore": 0.718,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Students should report to the examination centre at least 30 minutes before the scheduled commencement of the examination.",
+        "supporting_chunks": [
+          1,
+          8
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.718,
+        "chunkIndex": 13,
+        "preview": "ng for the examination. 7. EXAMINATION HALL TICKET AND EXAMINATION DAY GUIDELINES Students must follow the prescribed examination-day guidelines. 1. Students mu"
+      },
+      {
+        "rank": 2,
+        "score": 0.68,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 3,
+        "score": 0.67,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 4,
+        "score": 0.663,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 5,
+        "score": 0.657,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 6,
+        "score": 0.656,
+        "chunkIndex": 14,
+        "preview": "ow all instructions issued by the examination supervisors. 7. Any form of unfair means or examination malpractice will be dealt with according to university rul"
+      },
+      {
+        "rank": 7,
+        "score": 0.653,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 8,
+        "score": 0.652,
+        "chunkIndex": 3,
+        "preview": "Information and Cyber Security 10:00 AM – 1:00 PM 9 December 2026 PEC-705 Elective I – Data Science 10:00 AM – 1:00 PM Important Instructions: 1. Students must "
+      },
+      {
+        "rank": 9,
+        "score": 0.649,
+        "chunkIndex": 11,
+        "preview": "supervisors. 10.3 Unfair Means Any student found engaging in examination malpractice, impersonation, copying, or unauthorized communication may face disciplinar"
+      },
+      {
+        "rank": 10,
+        "score": 0.646,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      }
+    ]
+  },
+  {
+    "id": "exam-010",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "Can I take my mobile phone or smartwatch into the examination hall?",
+    "answerable": true,
+    "topScore": 0.709,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Electronic devices, mobile phones, smartwatches, and other prohibited materials are not permitted inside the examination hall.",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "This prohibition is stated in examination-day guideline 5.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.709,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 2,
+        "score": 0.674,
+        "chunkIndex": 13,
+        "preview": "ng for the examination. 7. EXAMINATION HALL TICKET AND EXAMINATION DAY GUIDELINES Students must follow the prescribed examination-day guidelines. 1. Students mu"
+      },
+      {
+        "rank": 3,
+        "score": 0.669,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 4,
+        "score": 0.646,
+        "chunkIndex": 11,
+        "preview": "supervisors. 10.3 Unfair Means Any student found engaging in examination malpractice, impersonation, copying, or unauthorized communication may face disciplinar"
+      },
+      {
+        "rank": 5,
+        "score": 0.632,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 6,
+        "score": 0.624,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 7,
+        "score": 0.621,
+        "chunkIndex": 14,
+        "preview": "ow all instructions issued by the examination supervisors. 7. Any form of unfair means or examination malpractice will be dealt with according to university rul"
+      },
+      {
+        "rank": 8,
+        "score": 0.619,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      },
+      {
+        "rank": 9,
+        "score": 0.614,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 10,
+        "score": 0.613,
+        "chunkIndex": 2,
+        "preview": "sity The examinations will be conducted at designated examination centres approved by the university. Students must carry their valid hall tickets and college i"
+      }
+    ]
+  },
+  {
+    "id": "exam-011",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "Where will I be able to download my hall ticket?",
+    "answerable": true,
+    "topScore": 0.667,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Hall tickets are available through the university examination portal",
+        "supporting_chunks": [
+          2,
+          4
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Hall tickets are available before the commencement of the examinations",
+        "supporting_chunks": [
+          2,
+          4
+        ],
+        "firstRank": 2
+      }
+    ],
+    "recallAtK": {
+      "1": 0,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 0.5,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.667,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 2,
+        "score": 0.661,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 3,
+        "score": 0.656,
+        "chunkIndex": 13,
+        "preview": "ng for the examination. 7. EXAMINATION HALL TICKET AND EXAMINATION DAY GUIDELINES Students must follow the prescribed examination-day guidelines. 1. Students mu"
+      },
+      {
+        "rank": 4,
+        "score": 0.634,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 5,
+        "score": 0.616,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 6,
+        "score": 0.616,
+        "chunkIndex": 10,
+        "preview": "tion Centre Updates Any changes to examination centres will be communicated through the official university website and college examination departments. Student"
+      },
+      {
+        "rank": 7,
+        "score": 0.607,
+        "chunkIndex": 2,
+        "preview": "sity The examinations will be conducted at designated examination centres approved by the university. Students must carry their valid hall tickets and college i"
+      },
+      {
+        "rank": 8,
+        "score": 0.605,
+        "chunkIndex": 9,
+        "preview": "e evaluation. 7. UNIVERSITY EXAMINATION SCHEDULE University examinations will be conducted at the end of each semester. The examination schedule will be announc"
+      },
+      {
+        "rank": 9,
+        "score": 0.597,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 10,
+        "score": 0.595,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      }
+    ]
+  },
+  {
+    "id": "exam-012",
+    "category": "factual",
+    "difficulty": "easy",
+    "question": "Whom should I approach first if I have an examination-related problem?",
+    "answerable": true,
+    "topScore": 0.699,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Students should first approach their respective college examination departments for examination-related issues.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.699,
+        "chunkIndex": 14,
+        "preview": "ow all instructions issued by the examination supervisors. 7. Any form of unfair means or examination malpractice will be dealt with according to university rul"
+      },
+      {
+        "rank": 2,
+        "score": 0.691,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 3,
+        "score": 0.691,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 4,
+        "score": 0.683,
+        "chunkIndex": 11,
+        "preview": "supervisors. 10.3 Unfair Means Any student found engaging in examination malpractice, impersonation, copying, or unauthorized communication may face disciplinar"
+      },
+      {
+        "rank": 5,
+        "score": 0.682,
+        "chunkIndex": 10,
+        "preview": "ocess. College authorities must: 1. Verify student registration details before approving examination forms. 2. Check the eligibility of students appearing for r"
+      },
+      {
+        "rank": 6,
+        "score": 0.663,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 7,
+        "score": 0.662,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 8,
+        "score": 0.657,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 9,
+        "score": 0.656,
+        "chunkIndex": 12,
+        "preview": "ge examination department. The university reserves the right to modify examination dates, sessions, or centres due to administrative or unavoidable circumstance"
+      },
+      {
+        "rank": 10,
+        "score": 0.653,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      }
+    ]
+  },
+  {
+    "id": "exam-013",
+    "category": "factual",
+    "difficulty": "medium",
+    "question": "Money was deducted from my account but the payment failed. What should I do?",
+    "answerable": true,
+    "topScore": 0.582,
+    "aboveThreshold": 8,
+    "facts": [
+      {
+        "fact": "In case of duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact the university payment support department.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.582,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 2,
+        "score": 0.537,
+        "chunkIndex": 20,
+        "preview": "ve. eeeee ● The account holder's name matches the student's application records. ● The account number and IFSC code are entered correctly. ● The account is elig"
+      },
+      {
+        "rank": 3,
+        "score": 0.534,
+        "chunkIndex": 21,
+        "preview": "d or invalid supporting documents. 3. Failure to satisfy the eligibility criteria. 4. Submission of incomplete applications. 5. Failure to complete document ver"
+      },
+      {
+        "rank": 4,
+        "score": 0.528,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 5,
+        "score": 0.517,
+        "chunkIndex": 19,
+        "preview": "ill be published on the official university website. Students may submit objections or corrections within the prescribed objection period. Stage 5: Final Approv"
+      },
+      {
+        "rank": 6,
+        "score": 0.515,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 7,
+        "score": 0.515,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 8,
+        "score": 0.508,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 9,
+        "score": 0.49,
+        "chunkIndex": 22,
+        "preview": "ship coordinators. For unresolved issues, students may submit a written grievance to the university Student Development Office. The grievance should include: ● "
+      },
+      {
+        "rank": 10,
+        "score": 0.49,
+        "chunkIndex": 15,
+        "preview": "ICATIONS AND GENERAL INSTRUCTIONS The university reserves the right to modify dates or reschedule academic activities due to administrative requirements, unfore"
+      }
+    ]
+  },
+  {
+    "id": "exam-014",
+    "category": "factual",
+    "difficulty": "medium",
+    "question": "When is the examination timetable expected to be released?",
+    "answerable": true,
+    "topScore": 0.698,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Expected release of examination timetable 12 December 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "The dates are tentative and may be revised by the university",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.698,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.694,
+        "chunkIndex": 4,
+        "preview": "15 December examinations 2026 Expected declaration of results January 2027 All colleges must ensure that the prescribed number of teaching days is completed bef"
+      },
+      {
+        "rank": 3,
+        "score": 0.689,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 4,
+        "score": 0.676,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 5,
+        "score": 0.675,
+        "chunkIndex": 9,
+        "preview": "e evaluation. 7. UNIVERSITY EXAMINATION SCHEDULE University examinations will be conducted at the end of each semester. The examination schedule will be announc"
+      },
+      {
+        "rank": 6,
+        "score": 0.673,
+        "chunkIndex": 1,
+        "preview": "edule provided in this document. The timetable includes examination dates, subject codes, subject names, examination sessions, and reporting instructions. Stude"
+      },
+      {
+        "rank": 7,
+        "score": 0.671,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 8,
+        "score": 0.668,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      },
+      {
+        "rank": 9,
+        "score": 0.667,
+        "chunkIndex": 5,
+        "preview": "ster academic review 5 March 2027 Second internal assessment 5–15 April 2027 Completion of regular teaching 20 April 2027 Practical examination period 22–30 Apr"
+      },
+      {
+        "rank": 10,
+        "score": 0.666,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      }
+    ]
+  },
+  {
+    "id": "exam-015",
+    "category": "factual",
+    "difficulty": "medium",
+    "question": "What happens if my attendance is below what the university requires?",
+    "answerable": true,
+    "topScore": 0.657,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Students falling short of the prescribed attendance requirements may not be permitted to appear for the examination unless they receive an applicable exemption under university regulations.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Students must satisfy the minimum attendance requirements prescribed by the university and their respective academic departments.",
+        "supporting_chunks": [
+          4
+        ],
+        "firstRank": 4
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 0.5,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.657,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 2,
+        "score": 0.632,
+        "chunkIndex": 13,
+        "preview": "cheduled lectures and practical sessions. eoeeee ● Completing assignments and academic projects. ● Participating in internal assessments. ● Meeting laboratory a"
+      },
+      {
+        "rank": 3,
+        "score": 0.628,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 4,
+        "score": 0.611,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 5,
+        "score": 0.608,
+        "chunkIndex": 12,
+        "preview": "nter-College Cultural Festival January 2027 National Science Day Activities February 2027 Technical Symposiums March 2027 Annual Sports Activities February–Marc"
+      },
+      {
+        "rank": 6,
+        "score": 0.593,
+        "chunkIndex": 8,
+        "preview": "vities. Students must participate in all mandatory internal assessments. Internal Assessment Guidelines: ● The first internal assessment for the first semester "
+      },
+      {
+        "rank": 7,
+        "score": 0.588,
+        "chunkIndex": 14,
+        "preview": "college coordinators. Participation certificates may be issued to eligible students after successful completion of approved programmes. 9. ADMINISTRATIVE OFFICE"
+      },
+      {
+        "rank": 8,
+        "score": 0.588,
+        "chunkIndex": 6,
+        "preview": "programmes must complete their admission formalities and university registration by 30 June 2026. 5.2 Continuing Students Students progressing to the next semes"
+      },
+      {
+        "rank": 9,
+        "score": 0.585,
+        "chunkIndex": 7,
+        "preview": "d other required documents are submitted to the respective college authorities. Incomplete documentation may delay academic registration and access to universit"
+      },
+      {
+        "rank": 10,
+        "score": 0.584,
+        "chunkIndex": 21,
+        "preview": "d or invalid supporting documents. 3. Failure to satisfy the eligibility criteria. 4. Submission of incomplete applications. 5. Failure to complete document ver"
+      }
+    ]
+  },
+  {
+    "id": "exam-016",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "I am an undergraduate regular student and I submit my form on 28 November 2026. How much do I have to pay in total?",
+    "answerable": true,
+    "topScore": 0.739,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "UG regular examination fee is ₹1,200",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Late fee for submissions between 26–30 November 2026 is ₹200",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Late fee is charged in addition to the regular examination fee",
+        "supporting_chunks": [
+          2,
+          4
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "A submission on 28 November 2026 falls within the 26–30 November late‑fee window",
+        "supporting_chunks": [
+          1,
+          7
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.739,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.696,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 3,
+        "score": 0.695,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 4,
+        "score": 0.695,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 5,
+        "score": 0.68,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 6,
+        "score": 0.677,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 7,
+        "score": 0.675,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 8,
+        "score": 0.662,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 9,
+        "score": 0.661,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 10,
+        "score": 0.656,
+        "chunkIndex": 5,
+        "preview": "ster academic review 5 March 2027 Second internal assessment 5–15 April 2027 Completion of regular teaching 20 April 2027 Practical examination period 22–30 Apr"
+      }
+    ]
+  },
+  {
+    "id": "exam-017",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "How much would a postgraduate regular student pay if they submit the form on 3 December 2026?",
+    "answerable": true,
+    "topScore": 0.721,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Postgraduate regular examination fee is ₹1,500",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Super late fee is ₹500",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Super late window is 1–5 December 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Late fee is charged in addition to the regular examination fee",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.721,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.689,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 3,
+        "score": 0.687,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 4,
+        "score": 0.683,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 5,
+        "score": 0.673,
+        "chunkIndex": 2,
+        "preview": "26. ● Second Semester: December 2026 to May 2027. The academic year will include regular teaching sessions, internal assessments, practical examinations, univer"
+      },
+      {
+        "rank": 6,
+        "score": 0.672,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 7,
+        "score": 0.668,
+        "chunkIndex": 5,
+        "preview": "ster academic review 5 March 2027 Second internal assessment 5–15 April 2027 Completion of regular teaching 20 April 2027 Practical examination period 22–30 Apr"
+      },
+      {
+        "rank": 8,
+        "score": 0.667,
+        "chunkIndex": 3,
+        "preview": "ter will commence in June 2026 for eligible undergraduate and postgraduate programmes. The following schedule will be applicable to affiliated colleges, subject"
+      },
+      {
+        "rank": 9,
+        "score": 0.667,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 10,
+        "score": 0.662,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      }
+    ]
+  },
+  {
+    "id": "exam-018",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "A backlog student wants to appear in 3 subjects and submits the form on 24 November 2026. What is the total fee?",
+    "answerable": true,
+    "topScore": 0.756,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Backlog examination fee is ₹800 per subject",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Last date for submission without late fee is 25 November 2026",
+        "supporting_chunks": [
+          2,
+          5
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Submission before or on 25 November 2026 incurs no late fee",
+        "supporting_chunks": [
+          2,
+          5
+        ],
+        "firstRank": 2
+      }
+    ],
+    "recallAtK": {
+      "1": 0.3333333333333333,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.756,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.741,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 3,
+        "score": 0.698,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 4,
+        "score": 0.695,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 5,
+        "score": 0.681,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 6,
+        "score": 0.679,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 7,
+        "score": 0.664,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 8,
+        "score": 0.662,
+        "chunkIndex": 2,
+        "preview": "sity The examinations will be conducted at designated examination centres approved by the university. Students must carry their valid hall tickets and college i"
+      },
+      {
+        "rank": 9,
+        "score": 0.661,
+        "chunkIndex": 5,
+        "preview": "Subject Name Examination Time 25 November 2026 BCA-501 Java Programming 2:00 PM – 5:00 PM 29 November 2026 BCA-502 Data Structures 2:00 PM – 5:00 PM 3 December "
+      },
+      {
+        "rank": 10,
+        "score": 0.657,
+        "chunkIndex": 4,
+        "preview": "mation Technology Semester: Semester V Date Subject Code Subject Name Examination Time 26 November 2026 IT-501 Database Management Systems 10:00 AM – 1:00 PM 30"
+      }
+    ]
+  },
+  {
+    "id": "exam-019",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "If I submit my form on 2 December 2026, which late fee category applies and how much is the late fee?",
+    "answerable": true,
+    "topScore": 0.712,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "The super late fee period is 1–5 December 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "The super late fee amount is ₹500",
+        "supporting_chunks": [
+          1,
+          3
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Late fee is charged in addition to the regular examination fee",
+        "supporting_chunks": [
+          3
+        ],
+        "firstRank": 3
+      }
+    ],
+    "recallAtK": {
+      "1": 0.6666666666666666,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.712,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.666,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 3,
+        "score": 0.644,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 4,
+        "score": 0.636,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 5,
+        "score": 0.627,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 6,
+        "score": 0.626,
+        "chunkIndex": 13,
+        "preview": "8. IMPORTANT APPLICATION DATES Students must follow the scholarship application schedule mentioned below. Application Activity Date Commencement of online appli"
+      },
+      {
+        "rank": 7,
+        "score": 0.626,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 8,
+        "score": 0.618,
+        "chunkIndex": 4,
+        "preview": "15 December examinations 2026 Expected declaration of results January 2027 All colleges must ensure that the prescribed number of teaching days is completed bef"
+      },
+      {
+        "rank": 9,
+        "score": 0.617,
+        "chunkIndex": 23,
+        "preview": "ation submission is 15 December 2026. 2. Applications submitted after the deadline may not be considered. 3. Meeting the minimum eligibility criteria does not g"
+      },
+      {
+        "rank": 10,
+        "score": 0.613,
+        "chunkIndex": 2,
+        "preview": "26. ● Second Semester: December 2026 to May 2027. The academic year will include regular teaching sessions, internal assessments, practical examinations, univer"
+      }
+    ]
+  },
+  {
+    "id": "exam-020",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "My admission and registration records seem incomplete. Can I directly submit the examination form, or what must I do first?",
+    "answerable": true,
+    "topScore": 0.739,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Students must satisfy eligibility requirements before submitting the examination form.",
+        "supporting_chunks": [
+          4
+        ],
+        "firstRank": 4
+      },
+      {
+        "fact": "Students with incomplete admission or registration records must contact their college administration before submitting the examination form.",
+        "supporting_chunks": [
+          4
+        ],
+        "firstRank": 4
+      }
+    ],
+    "recallAtK": {
+      "1": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 0.25,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.739,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 2,
+        "score": 0.731,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 3,
+        "score": 0.719,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 4,
+        "score": 0.715,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 5,
+        "score": 0.711,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 6,
+        "score": 0.708,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 7,
+        "score": 0.701,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 8,
+        "score": 0.701,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 9,
+        "score": 0.697,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 10,
+        "score": 0.69,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      }
+    ]
+  },
+  {
+    "id": "exam-021",
+    "category": "multi_hop",
+    "difficulty": "hard",
+    "question": "I noticed a wrong subject on the portal while filling my form. Whom should I contact and by when must a correction request be submitted?",
+    "answerable": true,
+    "topScore": 0.65,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "If any discrepancy is identified, students must immediately contact their respective college examination department.",
+        "supporting_chunks": [
+          1,
+          5
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Correction requests for subject selection must be submitted to the respective college examination department before the final verification deadline.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "The notice does not give a separate date for the final verification deadline.",
+        "supporting_chunks": [],
+        "firstRank": null
+      }
+    ],
+    "recallAtK": {
+      "1": 0.3333333333333333,
+      "3": 0.6666666666666666,
+      "4": 0.6666666666666666,
+      "5": 0.6666666666666666,
+      "10": 0.6666666666666666
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "10": false
+    },
+    "prodRecall": 0.6666666666666666,
+    "prodFullHit": false,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.65,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 2,
+        "score": 0.647,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 3,
+        "score": 0.639,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 4,
+        "score": 0.635,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 5,
+        "score": 0.63,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 6,
+        "score": 0.626,
+        "chunkIndex": 22,
+        "preview": "ship coordinators. For unresolved issues, students may submit a written grievance to the university Student Development Office. The grievance should include: ● "
+      },
+      {
+        "rank": 7,
+        "score": 0.614,
+        "chunkIndex": 11,
+        "preview": "supervisors. 10.3 Unfair Means Any student found engaging in examination malpractice, impersonation, copying, or unauthorized communication may face disciplinar"
+      },
+      {
+        "rank": 8,
+        "score": 0.597,
+        "chunkIndex": 10,
+        "preview": "ocess. College authorities must: 1. Verify student registration details before approving examination forms. 2. Check the eligibility of students appearing for r"
+      },
+      {
+        "rank": 9,
+        "score": 0.595,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 10,
+        "score": 0.594,
+        "chunkIndex": 17,
+        "preview": "unt details. Students must verify the information before proceeding. Step 5: Upload Supporting Documents Upload all documents applicable to the selected scholar"
+      }
+    ]
+  },
+  {
+    "id": "exam-022",
+    "category": "multi_hop",
+    "difficulty": "hard",
+    "question": "During which dates do colleges verify examination forms, and by when must they forward the verified forms to the university?",
+    "answerable": true,
+    "topScore": 0.769,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Colleges verify examination forms from 6 to 10 December 2026.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Verified forms must be forwarded to the university before 10 December 2026.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.769,
+        "chunkIndex": 10,
+        "preview": "ocess. College authorities must: 1. Verify student registration details before approving examination forms. 2. Check the eligibility of students appearing for r"
+      },
+      {
+        "rank": 2,
+        "score": 0.728,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 3,
+        "score": 0.715,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 4,
+        "score": 0.702,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 5,
+        "score": 0.697,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 6,
+        "score": 0.694,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 7,
+        "score": 0.69,
+        "chunkIndex": 18,
+        "preview": "ECTION PROCESS All scholarship applications will undergo a multi-level verification process. Stage 1: College-Level Verification The respective college administ"
+      },
+      {
+        "rank": 8,
+        "score": 0.689,
+        "chunkIndex": 10,
+        "preview": "tion Centre Updates Any changes to examination centres will be communicated through the official university website and college examination departments. Student"
+      },
+      {
+        "rank": 9,
+        "score": 0.682,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 10,
+        "score": 0.681,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      }
+    ]
+  },
+  {
+    "id": "exam-023",
+    "category": "multi_hop",
+    "difficulty": "hard",
+    "question": "My payment shows as pending and the amount has been debited. Is my form submitted, and what should I do?",
+    "answerable": true,
+    "topScore": 0.601,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "A form is considered successfully submitted only after the payment transaction is completed and a receipt is generated.",
+        "supporting_chunks": [
+          3
+        ],
+        "firstRank": 3
+      },
+      {
+        "fact": "A failed or pending transaction must not be treated as a successful submission.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "If the amount has been debited, the student should retain the transaction reference number and contact the university payment support department.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 0.3333333333333333,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.601,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 2,
+        "score": 0.591,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 3,
+        "score": 0.589,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 4,
+        "score": 0.557,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 5,
+        "score": 0.556,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 6,
+        "score": 0.554,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 7,
+        "score": 0.553,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 8,
+        "score": 0.551,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 9,
+        "score": 0.54,
+        "chunkIndex": 19,
+        "preview": "ill be published on the official university website. Students may submit objections or corrections within the prescribed objection period. Stage 5: Final Approv"
+      },
+      {
+        "rank": 10,
+        "score": 0.537,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      }
+    ]
+  },
+  {
+    "id": "exam-024",
+    "category": "multi_hop",
+    "difficulty": "hard",
+    "question": "I have pending backlog subjects from earlier semesters. Am I allowed to apply for them, and how do I select them in the form?",
+    "answerable": true,
+    "topScore": 0.709,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Students having pending backlog subjects from previous semesters may apply for the applicable backlog examinations, subject to the university's examination rules.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      },
+      {
+        "fact": "Backlog students should select the applicable pending subjects according to university records.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.709,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 2,
+        "score": 0.69,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 3,
+        "score": 0.673,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 4,
+        "score": 0.668,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 5,
+        "score": 0.649,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 6,
+        "score": 0.641,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 7,
+        "score": 0.638,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 8,
+        "score": 0.632,
+        "chunkIndex": 2,
+        "preview": "sity The examinations will be conducted at designated examination centres approved by the university. Students must carry their valid hall tickets and college i"
+      },
+      {
+        "rank": 9,
+        "score": 0.629,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 10,
+        "score": 0.629,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      }
+    ]
+  },
+  {
+    "id": "exam-025",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "Where do I get my hall ticket, and what must I carry to the examination centre?",
+    "answerable": true,
+    "topScore": 0.729,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Hall tickets are available through the university examination portal before the commencement of examinations.",
+        "supporting_chunks": [
+          3,
+          4
+        ],
+        "firstRank": 3
+      },
+      {
+        "fact": "Students must carry a printed or digitally accessible copy of the hall ticket.",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Students must carry a valid college identity card.",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 0.6666666666666666,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.729,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 2,
+        "score": 0.722,
+        "chunkIndex": 13,
+        "preview": "ng for the examination. 7. EXAMINATION HALL TICKET AND EXAMINATION DAY GUIDELINES Students must follow the prescribed examination-day guidelines. 1. Students mu"
+      },
+      {
+        "rank": 3,
+        "score": 0.676,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 4,
+        "score": 0.674,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 5,
+        "score": 0.648,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 6,
+        "score": 0.647,
+        "chunkIndex": 2,
+        "preview": "sity The examinations will be conducted at designated examination centres approved by the university. Students must carry their valid hall tickets and college i"
+      },
+      {
+        "rank": 7,
+        "score": 0.624,
+        "chunkIndex": 10,
+        "preview": "tion Centre Updates Any changes to examination centres will be communicated through the official university website and college examination departments. Student"
+      },
+      {
+        "rank": 8,
+        "score": 0.62,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 9,
+        "score": 0.618,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 10,
+        "score": 0.614,
+        "chunkIndex": 14,
+        "preview": "ow all instructions issued by the examination supervisors. 7. Any form of unfair means or examination malpractice will be dealt with according to university rul"
+      }
+    ]
+  },
+  {
+    "id": "exam-026",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "If the university changes the examination dates, how will students be informed?",
+    "answerable": true,
+    "topScore": 0.72,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "The listed dates are tentative and may be revised.",
+        "supporting_chunks": [
+          4,
+          6,
+          7
+        ],
+        "firstRank": 4
+      },
+      {
+        "fact": "Any modifications will be communicated through an official university notification.",
+        "supporting_chunks": [
+          4,
+          6,
+          7
+        ],
+        "firstRank": 4
+      }
+    ],
+    "recallAtK": {
+      "1": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 0.25,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.72,
+        "chunkIndex": 10,
+        "preview": "tion Centre Updates Any changes to examination centres will be communicated through the official university website and college examination departments. Student"
+      },
+      {
+        "rank": 2,
+        "score": 0.704,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 3,
+        "score": 0.702,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 4,
+        "score": 0.699,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 5,
+        "score": 0.698,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 6,
+        "score": 0.696,
+        "chunkIndex": 12,
+        "preview": "ge examination department. The university reserves the right to modify examination dates, sessions, or centres due to administrative or unavoidable circumstance"
+      },
+      {
+        "rank": 7,
+        "score": 0.694,
+        "chunkIndex": 15,
+        "preview": "ICATIONS AND GENERAL INSTRUCTIONS The university reserves the right to modify dates or reschedule academic activities due to administrative requirements, unfore"
+      },
+      {
+        "rank": 8,
+        "score": 0.694,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 9,
+        "score": 0.683,
+        "chunkIndex": 9,
+        "preview": "e evaluation. 7. UNIVERSITY EXAMINATION SCHEDULE University examinations will be conducted at the end of each semester. The examination schedule will be announc"
+      },
+      {
+        "rank": 10,
+        "score": 0.678,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      }
+    ]
+  },
+  {
+    "id": "exam-027",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "What is the reporting-time rule for the exam centre, and what can happen if I arrive late?",
+    "answerable": true,
+    "topScore": 0.679,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Students must report to the examination centre at least 30 minutes before the scheduled commencement of the examination.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Students arriving late may be denied entry in accordance with the applicable examination regulations.",
+        "supporting_chunks": [
+          9
+        ],
+        "firstRank": 9
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "10": true
+    },
+    "prodRecall": 0.5,
+    "prodFullHit": false,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.679,
+        "chunkIndex": 13,
+        "preview": "ng for the examination. 7. EXAMINATION HALL TICKET AND EXAMINATION DAY GUIDELINES Students must follow the prescribed examination-day guidelines. 1. Students mu"
+      },
+      {
+        "rank": 2,
+        "score": 0.678,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 3,
+        "score": 0.676,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 4,
+        "score": 0.672,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 5,
+        "score": 0.672,
+        "chunkIndex": 11,
+        "preview": "supervisors. 10.3 Unfair Means Any student found engaging in examination malpractice, impersonation, copying, or unauthorized communication may face disciplinar"
+      },
+      {
+        "rank": 6,
+        "score": 0.662,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 7,
+        "score": 0.661,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 8,
+        "score": 0.66,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 9,
+        "score": 0.648,
+        "chunkIndex": 14,
+        "preview": "ow all instructions issued by the examination supervisors. 7. Any form of unfair means or examination malpractice will be dealt with according to university rul"
+      },
+      {
+        "rank": 10,
+        "score": 0.648,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      }
+    ]
+  },
+  {
+    "id": "exam-028",
+    "category": "multi_hop",
+    "difficulty": "medium",
+    "question": "What documents may I need to upload in the form, and what should I do with the submission receipt afterwards?",
+    "answerable": true,
+    "topScore": 0.689,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Upload passport-size photograph, student identity card, previous semester marksheet (where applicable), and eligibility or exemption documents (if required).",
+        "supporting_chunks": [
+          7
+        ],
+        "firstRank": 7
+      },
+      {
+        "fact": "After successful payment, download and retain the submission receipt until the completion of the examination process.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "10": true
+    },
+    "prodRecall": 0.5,
+    "prodFullHit": false,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.689,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 2,
+        "score": 0.687,
+        "chunkIndex": 17,
+        "preview": "unt details. Students must verify the information before proceeding. Step 5: Upload Supporting Documents Upload all documents applicable to the selected scholar"
+      },
+      {
+        "rank": 3,
+        "score": 0.641,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 4,
+        "score": 0.629,
+        "chunkIndex": 15,
+        "preview": "issued by a competent authority, wherever applicable. 9. Caste or category certificate, wherever applicable under the selected scheme. 10. Disability certificat"
+      },
+      {
+        "rank": 5,
+        "score": 0.627,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 6,
+        "score": 0.618,
+        "chunkIndex": 14,
+        "preview": "bmit applications well before the deadline to avoid technical difficulties or incomplete submissions. 9. DOCUMENTS REQUIRED FOR SCHOLARSHIP APPLICATION Applican"
+      },
+      {
+        "rank": 7,
+        "score": 0.615,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 8,
+        "score": 0.611,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 9,
+        "score": 0.604,
+        "chunkIndex": 22,
+        "preview": "ship coordinators. For unresolved issues, students may submit a written grievance to the university Student Development Office. The grievance should include: ● "
+      },
+      {
+        "rank": 10,
+        "score": 0.603,
+        "chunkIndex": 10,
+        "preview": "ocess. College authorities must: 1. Verify student registration details before approving examination forms. 2. Check the eligibility of students appearing for r"
+      }
+    ]
+  },
+  {
+    "id": "exam-029",
+    "category": "multi_hop",
+    "difficulty": "hard",
+    "question": "I missed the 25 November deadline. Can I still submit the form, and can I ask for a deadline extension?",
+    "answerable": true,
+    "topScore": 0.666,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Late fee of ₹200 applies from 26 to 30 November 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Super late fee of ₹500 applies from 1 to 5 December 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Deadline extension requests are not ordinarily entertained unless specifically approved by the university examination authorities",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.666,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.644,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 3,
+        "score": 0.639,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 4,
+        "score": 0.626,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 5,
+        "score": 0.608,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 6,
+        "score": 0.595,
+        "chunkIndex": 23,
+        "preview": "ation submission is 15 December 2026. 2. Applications submitted after the deadline may not be considered. 3. Meeting the minimum eligibility criteria does not g"
+      },
+      {
+        "rank": 7,
+        "score": 0.592,
+        "chunkIndex": 13,
+        "preview": "8. IMPORTANT APPLICATION DATES Students must follow the scholarship application schedule mentioned below. Application Activity Date Commencement of online appli"
+      },
+      {
+        "rank": 8,
+        "score": 0.59,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 9,
+        "score": 0.58,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 10,
+        "score": 0.579,
+        "chunkIndex": 22,
+        "preview": "ship coordinators. For unresolved issues, students may submit a written grievance to the university Student Development Office. The grievance should include: ● "
+      }
+    ]
+  },
+  {
+    "id": "exam-030",
+    "category": "multi_hop",
+    "difficulty": "hard",
+    "question": "A repeater student submits the examination form on 27 November 2026. What total amount must they pay?",
+    "answerable": true,
+    "topScore": 0.754,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Repeater examination fee is ₹1,000",
+        "supporting_chunks": [
+          4
+        ],
+        "firstRank": 4
+      },
+      {
+        "fact": "Late fee of ₹200 applies to submissions between 26–30 November 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "27 November 2026 falls within the 26–30 November 2026 late‑fee window",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Late fee is charged in addition to the regular examination fee",
+        "supporting_chunks": [
+          4
+        ],
+        "firstRank": 4
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 0.5,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.754,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.733,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 3,
+        "score": 0.716,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 4,
+        "score": 0.705,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 5,
+        "score": 0.703,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 6,
+        "score": 0.702,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 7,
+        "score": 0.693,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 8,
+        "score": 0.68,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 9,
+        "score": 0.672,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 10,
+        "score": 0.666,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      }
+    ]
+  },
+  {
+    "id": "exam-031",
+    "category": "numerical",
+    "difficulty": "easy",
+    "question": "How much more is the postgraduate regular examination fee than the undergraduate regular examination fee?",
+    "answerable": true,
+    "topScore": 0.753,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Undergraduate – Regular Examination fee is ₹1,200.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Postgraduate – Regular Examination fee is ₹1,500.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.753,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.68,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 3,
+        "score": 0.636,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 4,
+        "score": 0.628,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 5,
+        "score": 0.622,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 6,
+        "score": 0.62,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 7,
+        "score": 0.62,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 8,
+        "score": 0.609,
+        "chunkIndex": 5,
+        "preview": "ster academic review 5 March 2027 Second internal assessment 5–15 April 2027 Completion of regular teaching 20 April 2027 Practical examination period 22–30 Apr"
+      },
+      {
+        "rank": 9,
+        "score": 0.606,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 10,
+        "score": 0.605,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      }
+    ]
+  },
+  {
+    "id": "exam-032",
+    "category": "numerical",
+    "difficulty": "easy",
+    "question": "What is the total backlog examination fee for 4 subjects, assuming no late fee?",
+    "answerable": true,
+    "topScore": 0.771,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Backlog Examination fee ₹800 per subject",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Number of subjects 4",
+        "supporting_chunks": [],
+        "firstRank": null
+      }
+    ],
+    "recallAtK": {
+      "1": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.5,
+      "10": 0.5
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "10": false
+    },
+    "prodRecall": 0.5,
+    "prodFullHit": false,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.771,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.714,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 3,
+        "score": 0.669,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 4,
+        "score": 0.652,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 5,
+        "score": 0.65,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 6,
+        "score": 0.649,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 7,
+        "score": 0.643,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 8,
+        "score": 0.635,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 9,
+        "score": 0.631,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 10,
+        "score": 0.63,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      }
+    ]
+  },
+  {
+    "id": "exam-033",
+    "category": "numerical",
+    "difficulty": "easy",
+    "question": "What would the practical examination fee amount to for 5 subjects?",
+    "answerable": true,
+    "topScore": 0.702,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Practical Examination fee is ₹300 per subject.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Practical Examination fee is charged per subject.",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.702,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.686,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 3,
+        "score": 0.628,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 4,
+        "score": 0.628,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 5,
+        "score": 0.614,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      },
+      {
+        "rank": 6,
+        "score": 0.614,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 7,
+        "score": 0.611,
+        "chunkIndex": 4,
+        "preview": "mation Technology Semester: Semester V Date Subject Code Subject Name Examination Time 26 November 2026 IT-501 Database Management Systems 10:00 AM – 1:00 PM 30"
+      },
+      {
+        "rank": 8,
+        "score": 0.602,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 9,
+        "score": 0.6,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 10,
+        "score": 0.599,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      }
+    ]
+  },
+  {
+    "id": "exam-034",
+    "category": "numerical",
+    "difficulty": "easy",
+    "question": "What is the difference between the super late fee and the regular late fee?",
+    "answerable": true,
+    "topScore": 0.647,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Regular late fee: ₹200",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Super late fee: ₹500",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.647,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 2,
+        "score": 0.618,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 3,
+        "score": 0.557,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 4,
+        "score": 0.542,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 5,
+        "score": 0.53,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 6,
+        "score": 0.521,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 7,
+        "score": 0.514,
+        "chunkIndex": 12,
+        "preview": "turday 9:00 AM – 5:00 PM Sunday Closed Important Library Announcements 1. Students must carry their valid university identity cards while entering the library. "
+      },
+      {
+        "rank": 8,
+        "score": 0.513,
+        "chunkIndex": 6,
+        "preview": "programmes must complete their admission formalities and university registration by 30 June 2026. 5.2 Continuing Students Students progressing to the next semes"
+      },
+      {
+        "rank": 9,
+        "score": 0.511,
+        "chunkIndex": 11,
+        "preview": "supervisors. 10.3 Unfair Means Any student found engaging in examination malpractice, impersonation, copying, or unauthorized communication may face disciplinar"
+      },
+      {
+        "rank": 10,
+        "score": 0.509,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      }
+    ]
+  },
+  {
+    "id": "exam-035",
+    "category": "numerical",
+    "difficulty": "medium",
+    "question": "For how many days (counting both the first and last date) is submission allowed with the ₹200 late fee?",
+    "answerable": true,
+    "topScore": 0.717,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Submission with late fee of ₹200 is allowed from 26 to 30 November 2026 inclusive.",
+        "supporting_chunks": [
+          2
+        ],
+        "firstRank": 2
+      }
+    ],
+    "recallAtK": {
+      "1": 0,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 0.5,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.717,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 2,
+        "score": 0.701,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 3,
+        "score": 0.669,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 4,
+        "score": 0.65,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 5,
+        "score": 0.631,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 6,
+        "score": 0.628,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 7,
+        "score": 0.627,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 8,
+        "score": 0.621,
+        "chunkIndex": 13,
+        "preview": "8. IMPORTANT APPLICATION DATES Students must follow the scholarship application schedule mentioned below. Application Activity Date Commencement of online appli"
+      },
+      {
+        "rank": 9,
+        "score": 0.617,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 10,
+        "score": 0.612,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      }
+    ]
+  },
+  {
+    "id": "exam-036",
+    "category": "numerical",
+    "difficulty": "hard",
+    "question": "How many days elapse between the expected commencement and expected completion of examinations?",
+    "answerable": true,
+    "topScore": 0.725,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Expected commencement of examinations: 15 December 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Expected completion of examinations: 15 January 2027",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Both dates are tentative",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.725,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.716,
+        "chunkIndex": 4,
+        "preview": "15 December examinations 2026 Expected declaration of results January 2027 All colleges must ensure that the prescribed number of teaching days is completed bef"
+      },
+      {
+        "rank": 3,
+        "score": 0.712,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 4,
+        "score": 0.693,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      },
+      {
+        "rank": 5,
+        "score": 0.692,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 6,
+        "score": 0.691,
+        "chunkIndex": 9,
+        "preview": "e evaluation. 7. UNIVERSITY EXAMINATION SCHEDULE University examinations will be conducted at the end of each semester. The examination schedule will be announc"
+      },
+      {
+        "rank": 7,
+        "score": 0.686,
+        "chunkIndex": 6,
+        "preview": "agement Systems 10:00 AM – 1:00 PM 30 November 2026 MCA-302 Advanced Java Programming 10:00 AM – 1:00 PM 4 December 2026 MCA-303 Software Project Management 10:"
+      },
+      {
+        "rank": 8,
+        "score": 0.682,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 9,
+        "score": 0.681,
+        "chunkIndex": 5,
+        "preview": "ster academic review 5 March 2027 Second internal assessment 5–15 April 2027 Completion of regular teaching 20 April 2027 Practical examination period 22–30 Apr"
+      },
+      {
+        "rank": 10,
+        "score": 0.681,
+        "chunkIndex": 2,
+        "preview": "26. ● Second Semester: December 2026 to May 2027. The academic year will include regular teaching sessions, internal assessments, practical examinations, univer"
+      }
+    ]
+  },
+  {
+    "id": "exam-037",
+    "category": "numerical",
+    "difficulty": "hard",
+    "question": "A backlog student paid ₹2,600 in total after submitting in the 26–30 November window. For how many subjects did they register?",
+    "answerable": true,
+    "topScore": 0.718,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Backlog examination fee is ₹800 per subject",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Late fee of ₹200 applies for submissions made between 26–30 November",
+        "supporting_chunks": [
+          1,
+          2
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Late fee is added on top of the regular examination fee",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Total amount paid by the student is ₹2,600",
+        "supporting_chunks": [],
+        "firstRank": null
+      }
+    ],
+    "recallAtK": {
+      "1": 0.75,
+      "3": 0.75,
+      "4": 0.75,
+      "5": 0.75,
+      "10": 0.75
+    },
+    "fullHitAtK": {
+      "1": false,
+      "3": false,
+      "4": false,
+      "5": false,
+      "10": false
+    },
+    "prodRecall": 0.75,
+    "prodFullHit": false,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.718,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.699,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 3,
+        "score": 0.674,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 4,
+        "score": 0.671,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 5,
+        "score": 0.657,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 6,
+        "score": 0.651,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 7,
+        "score": 0.644,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 8,
+        "score": 0.642,
+        "chunkIndex": 2,
+        "preview": "26. ● Second Semester: December 2026 to May 2027. The academic year will include regular teaching sessions, internal assessments, practical examinations, univer"
+      },
+      {
+        "rank": 9,
+        "score": 0.641,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 10,
+        "score": 0.64,
+        "chunkIndex": 5,
+        "preview": "Subject Name Examination Time 25 November 2026 BCA-501 Java Programming 2:00 PM – 5:00 PM 29 November 2026 BCA-502 Data Structures 2:00 PM – 5:00 PM 3 December "
+      }
+    ]
+  },
+  {
+    "id": "exam-038",
+    "category": "numerical",
+    "difficulty": "medium",
+    "question": "How many days are there between the expected release of the timetable and the expected start of the examinations?",
+    "answerable": true,
+    "topScore": 0.69,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Expected release of examination timetable: 12 December 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Expected commencement of examinations: 15 December 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.69,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.684,
+        "chunkIndex": 4,
+        "preview": "15 December examinations 2026 Expected declaration of results January 2027 All colleges must ensure that the prescribed number of teaching days is completed bef"
+      },
+      {
+        "rank": 3,
+        "score": 0.669,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 4,
+        "score": 0.666,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 5,
+        "score": 0.661,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      },
+      {
+        "rank": 6,
+        "score": 0.659,
+        "chunkIndex": 1,
+        "preview": "edule provided in this document. The timetable includes examination dates, subject codes, subject names, examination sessions, and reporting instructions. Stude"
+      },
+      {
+        "rank": 7,
+        "score": 0.656,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 8,
+        "score": 0.652,
+        "chunkIndex": 4,
+        "preview": "mation Technology Semester: Semester V Date Subject Code Subject Name Examination Time 26 November 2026 IT-501 Database Management Systems 10:00 AM – 1:00 PM 30"
+      },
+      {
+        "rank": 9,
+        "score": 0.649,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 10,
+        "score": 0.644,
+        "chunkIndex": 5,
+        "preview": "ster academic review 5 March 2027 Second internal assessment 5–15 April 2027 Completion of regular teaching 20 April 2027 Practical examination period 22–30 Apr"
+      }
+    ]
+  },
+  {
+    "id": "exam-039",
+    "category": "numerical",
+    "difficulty": "medium",
+    "question": "How much more does a backlog student registering for 2 subjects pay than a repeater student, ignoring late fees?",
+    "answerable": true,
+    "topScore": 0.749,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Backlog Examination fee is ₹800 per subject",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Repeater Examination fee is ₹1,000",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.749,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.661,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 3,
+        "score": 0.653,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 4,
+        "score": 0.642,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 5,
+        "score": 0.641,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 6,
+        "score": 0.625,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 7,
+        "score": 0.625,
+        "chunkIndex": 6,
+        "preview": "programmes must complete their admission formalities and university registration by 30 June 2026. 5.2 Continuing Students Students progressing to the next semes"
+      },
+      {
+        "rank": 8,
+        "score": 0.62,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 9,
+        "score": 0.611,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 10,
+        "score": 0.61,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      }
+    ]
+  },
+  {
+    "id": "exam-040",
+    "category": "numerical",
+    "difficulty": "hard",
+    "question": "Counting from commencement of form submission through the end of the super late period, how many calendar days is the form submission process open (inclusive)?",
+    "answerable": true,
+    "topScore": 0.66,
+    "aboveThreshold": 10,
+    "facts": [
+      {
+        "fact": "Form submission opens on 15 November 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      },
+      {
+        "fact": "Super late period ends on 5 December 2026",
+        "supporting_chunks": [
+          1
+        ],
+        "firstRank": 1
+      }
+    ],
+    "recallAtK": {
+      "1": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "10": 1
+    },
+    "fullHitAtK": {
+      "1": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "10": true
+    },
+    "prodRecall": 1,
+    "prodFullHit": true,
+    "mrr": 1,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.66,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 2,
+        "score": 0.623,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 3,
+        "score": 0.603,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 4,
+        "score": 0.598,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 5,
+        "score": 0.589,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 6,
+        "score": 0.588,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 7,
+        "score": 0.585,
+        "chunkIndex": 13,
+        "preview": "8. IMPORTANT APPLICATION DATES Students must follow the scholarship application schedule mentioned below. Application Activity Date Commencement of online appli"
+      },
+      {
+        "rank": 8,
+        "score": 0.581,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 9,
+        "score": 0.58,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 10,
+        "score": 0.572,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      }
+    ]
+  },
+  {
+    "id": "exam-041",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "What is the subject-wise examination timetable for the Winter Semester Examination 2026?",
+    "answerable": false,
+    "topScore": 0.815,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.815,
+        "chunkIndex": 1,
+        "preview": "edule provided in this document. The timetable includes examination dates, subject codes, subject names, examination sessions, and reporting instructions. Stude"
+      },
+      {
+        "rank": 2,
+        "score": 0.79,
+        "chunkIndex": 2,
+        "preview": "26. ● Second Semester: December 2026 to May 2027. The academic year will include regular teaching sessions, internal assessments, practical examinations, univer"
+      },
+      {
+        "rank": 3,
+        "score": 0.786,
+        "chunkIndex": 0,
+        "preview": "SAVITRIBAI PHULE PUNE UNIVERSITY (Formerly University of Pune) Ganeshkhind, Pune – 411007, Maharashtra, India OFFICE OF THE CONTROLLER OF EXAMINATIONS OFFICIAL "
+      },
+      {
+        "rank": 4,
+        "score": 0.78,
+        "chunkIndex": 4,
+        "preview": "15 December examinations 2026 Expected declaration of results January 2027 All colleges must ensure that the prescribed number of teaching days is completed bef"
+      },
+      {
+        "rank": 5,
+        "score": 0.777,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 6,
+        "score": 0.771,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 7,
+        "score": 0.767,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      },
+      {
+        "rank": 8,
+        "score": 0.767,
+        "chunkIndex": 13,
+        "preview": "ORDER OF THE UNIVERSITY AUTHORITIES CONTROLLER OF EXAMINATIONS Savitri bai Phule Pune University Ganeshkhind, Pune – 411007 Maharashtra, India Document Referenc"
+      },
+      {
+        "rank": 9,
+        "score": 0.755,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 10,
+        "score": 0.751,
+        "chunkIndex": 6,
+        "preview": "agement Systems 10:00 AM – 1:00 PM 30 November 2026 MCA-302 Advanced Java Programming 10:00 AM – 1:00 PM 4 December 2026 MCA-303 Software Project Management 10:"
+      }
+    ]
+  },
+  {
+    "id": "exam-042",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "Which examination centre will be allotted to students of Bharati Vidyapeeth's College of Engineering?",
+    "answerable": false,
+    "topScore": 0.692,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.692,
+        "chunkIndex": 2,
+        "preview": "sity The examinations will be conducted at designated examination centres approved by the university. Students must carry their valid hall tickets and college i"
+      },
+      {
+        "rank": 2,
+        "score": 0.657,
+        "chunkIndex": 3,
+        "preview": "Information and Cyber Security 10:00 AM – 1:00 PM 9 December 2026 PEC-705 Elective I – Data Science 10:00 AM – 1:00 PM Important Instructions: 1. Students must "
+      },
+      {
+        "rank": 3,
+        "score": 0.656,
+        "chunkIndex": 14,
+        "preview": "ow all instructions issued by the examination supervisors. 7. Any form of unfair means or examination malpractice will be dealt with according to university rul"
+      },
+      {
+        "rank": 4,
+        "score": 0.656,
+        "chunkIndex": 12,
+        "preview": "ge examination department. The university reserves the right to modify examination dates, sessions, or centres due to administrative or unavoidable circumstance"
+      },
+      {
+        "rank": 5,
+        "score": 0.639,
+        "chunkIndex": 0,
+        "preview": "SAVITRIBAI PHULE PUNE UNIVERSITY (Formerly University of Pune) Ganeshkhind, Pune – 411007, Maharashtra, India OFFICE OF THE CONTROLLER OF EXAMINATIONS OFFICIAL "
+      },
+      {
+        "rank": 6,
+        "score": 0.637,
+        "chunkIndex": 13,
+        "preview": "ORDER OF THE UNIVERSITY AUTHORITIES CONTROLLER OF EXAMINATIONS Savitri bai Phule Pune University Ganeshkhind, Pune – 411007 Maharashtra, India Document Referenc"
+      },
+      {
+        "rank": 7,
+        "score": 0.636,
+        "chunkIndex": 1,
+        "preview": "edule provided in this document. The timetable includes examination dates, subject codes, subject names, examination sessions, and reporting instructions. Stude"
+      },
+      {
+        "rank": 8,
+        "score": 0.635,
+        "chunkIndex": 15,
+        "preview": "ns Location: Ganeshkhind, Pune – 411007, Maharashtra, India Official Website: https://unipune.ac.in Students should regularly check the official university webs"
+      },
+      {
+        "rank": 9,
+        "score": 0.629,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      },
+      {
+        "rank": 10,
+        "score": 0.627,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      }
+    ]
+  },
+  {
+    "id": "exam-043",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "How many days will it take to get a refund if I pay the examination fee twice by mistake?",
+    "answerable": false,
+    "topScore": 0.713,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.713,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 2,
+        "score": 0.638,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 3,
+        "score": 0.636,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 4,
+        "score": 0.61,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 5,
+        "score": 0.61,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      },
+      {
+        "rank": 6,
+        "score": 0.606,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 7,
+        "score": 0.593,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 8,
+        "score": 0.593,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 9,
+        "score": 0.591,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 10,
+        "score": 0.578,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      }
+    ]
+  },
+  {
+    "id": "exam-044",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "When will the results of the Winter Semester Examination 2026 be declared?",
+    "answerable": false,
+    "topScore": 0.803,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.803,
+        "chunkIndex": 4,
+        "preview": "15 December examinations 2026 Expected declaration of results January 2027 All colleges must ensure that the prescribed number of teaching days is completed bef"
+      },
+      {
+        "rank": 2,
+        "score": 0.78,
+        "chunkIndex": 2,
+        "preview": "26. ● Second Semester: December 2026 to May 2027. The academic year will include regular teaching sessions, internal assessments, practical examinations, univer"
+      },
+      {
+        "rank": 3,
+        "score": 0.761,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 4,
+        "score": 0.742,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 5,
+        "score": 0.739,
+        "chunkIndex": 9,
+        "preview": "e evaluation. 7. UNIVERSITY EXAMINATION SCHEDULE University examinations will be conducted at the end of each semester. The examination schedule will be announc"
+      },
+      {
+        "rank": 6,
+        "score": 0.729,
+        "chunkIndex": 1,
+        "preview": "edule provided in this document. The timetable includes examination dates, subject codes, subject names, examination sessions, and reporting instructions. Stude"
+      },
+      {
+        "rank": 7,
+        "score": 0.729,
+        "chunkIndex": 7,
+        "preview": "ination forms. Step 1: Access the Examination Portal Visit the official university website and navigate to the examination section. Select the Winter Semester E"
+      },
+      {
+        "rank": 8,
+        "score": 0.72,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 9,
+        "score": 0.719,
+        "chunkIndex": 0,
+        "preview": "SAVITRIBAI PHULE PUNE UNIVERSITY (Formerly University of Pune) Ganeshkhind, Pune – 411007, Maharashtra, India OFFICE OF THE CONTROLLER OF EXAMINATIONS OFFICIAL "
+      },
+      {
+        "rank": 10,
+        "score": 0.708,
+        "chunkIndex": 0,
+        "preview": "SAVITRIBAI PHULE PUNE UNIVERSITY (Formerly University of Pune) Ganeshkhind, Pune – 411007, Maharashtra, India OFFICE OF THE CONTROLLER OF EXAMINATIONS OFFICIAL "
+      }
+    ]
+  },
+  {
+    "id": "exam-045",
+    "category": "unanswerable",
+    "difficulty": "hard",
+    "question": "What is the minimum attendance percentage required to be eligible for the examination?",
+    "answerable": false,
+    "topScore": 0.716,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.716,
+        "chunkIndex": 4,
+        "preview": "prescribed by the university and their respective academic departments. Students falling short of the prescribed attendance requirements may not be permitted to"
+      },
+      {
+        "rank": 2,
+        "score": 0.707,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 3,
+        "score": 0.672,
+        "chunkIndex": 13,
+        "preview": "cheduled lectures and practical sessions. eoeeee ● Completing assignments and academic projects. ● Participating in internal assessments. ● Meeting laboratory a"
+      },
+      {
+        "rank": 4,
+        "score": 0.656,
+        "chunkIndex": 13,
+        "preview": "ng for the examination. 7. EXAMINATION HALL TICKET AND EXAMINATION DAY GUIDELINES Students must follow the prescribed examination-day guidelines. 1. Students mu"
+      },
+      {
+        "rank": 5,
+        "score": 0.639,
+        "chunkIndex": 12,
+        "preview": "nter-College Cultural Festival January 2027 National Science Day Activities February 2027 Technical Symposiums March 2027 Annual Sports Activities February–Marc"
+      },
+      {
+        "rank": 6,
+        "score": 0.639,
+        "chunkIndex": 8,
+        "preview": "vities. Students must participate in all mandatory internal assessments. Internal Assessment Guidelines: ● The first internal assessment for the first semester "
+      },
+      {
+        "rank": 7,
+        "score": 0.634,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 8,
+        "score": 0.629,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 9,
+        "score": 0.624,
+        "chunkIndex": 1,
+        "preview": "pearing for regular, backlog, repeater, and supplementary examinations must complete the examination form submission process within the prescribed schedule. The"
+      },
+      {
+        "rank": 10,
+        "score": 0.623,
+        "chunkIndex": 9,
+        "preview": "e evaluation. 7. UNIVERSITY EXAMINATION SCHEDULE University examinations will be conducted at the end of each semester. The examination schedule will be announc"
+      }
+    ]
+  },
+  {
+    "id": "exam-046",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "What is the university examination helpline number?",
+    "answerable": false,
+    "topScore": 0.715,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.715,
+        "chunkIndex": 14,
+        "preview": "ow all instructions issued by the examination supervisors. 7. Any form of unfair means or examination malpractice will be dealt with according to university rul"
+      },
+      {
+        "rank": 2,
+        "score": 0.696,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 3,
+        "score": 0.689,
+        "chunkIndex": 12,
+        "preview": "ge examination department. The university reserves the right to modify examination dates, sessions, or centres due to administrative or unavoidable circumstance"
+      },
+      {
+        "rank": 4,
+        "score": 0.679,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 5,
+        "score": 0.671,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 6,
+        "score": 0.664,
+        "chunkIndex": 8,
+        "preview": "nistrative offices will remain closed on 26 January 2027 on account of Republic Day. Essential security and campus maintenance services will continue operating."
+      },
+      {
+        "rank": 7,
+        "score": 0.662,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 8,
+        "score": 0.662,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 9,
+        "score": 0.661,
+        "chunkIndex": 10,
+        "preview": "tion Centre Updates Any changes to examination centres will be communicated through the official university website and college examination departments. Student"
+      },
+      {
+        "rank": 10,
+        "score": 0.658,
+        "chunkIndex": 9,
+        "preview": "e evaluation. 7. UNIVERSITY EXAMINATION SCHEDULE University examinations will be conducted at the end of each semester. The examination schedule will be announc"
+      }
+    ]
+  },
+  {
+    "id": "exam-047",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "What is the maximum file size and the required image format for the passport-size photograph upload?",
+    "answerable": false,
+    "topScore": 0.586,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.586,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      },
+      {
+        "rank": 2,
+        "score": 0.584,
+        "chunkIndex": 14,
+        "preview": "bmit applications well before the deadline to avoid technical difficulties or incomplete submissions. 9. DOCUMENTS REQUIRED FOR SCHOLARSHIP APPLICATION Applican"
+      },
+      {
+        "rank": 3,
+        "score": 0.576,
+        "chunkIndex": 15,
+        "preview": "issued by a competent authority, wherever applicable. 9. Caste or category certificate, wherever applicable under the selected scheme. 10. Disability certificat"
+      },
+      {
+        "rank": 4,
+        "score": 0.575,
+        "chunkIndex": 17,
+        "preview": "unt details. Students must verify the information before proceeding. Step 5: Upload Supporting Documents Upload all documents applicable to the selected scholar"
+      },
+      {
+        "rank": 5,
+        "score": 0.571,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 6,
+        "score": 0.547,
+        "chunkIndex": 13,
+        "preview": "8. IMPORTANT APPLICATION DATES Students must follow the scholarship application schedule mentioned below. Application Activity Date Commencement of online appli"
+      },
+      {
+        "rank": 7,
+        "score": 0.547,
+        "chunkIndex": 12,
+        "preview": "ho are the only girl child in their family. Eligibility Criteria: 1. The applicant must be enrolled in an eligible undergraduate or postgraduate programme. 2. T"
+      },
+      {
+        "rank": 8,
+        "score": 0.547,
+        "chunkIndex": 20,
+        "preview": "ve. eeeee ● The account holder's name matches the student's application records. ● The account number and IFSC code are entered correctly. ● The account is elig"
+      },
+      {
+        "rank": 9,
+        "score": 0.546,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 10,
+        "score": 0.546,
+        "chunkIndex": 11,
+        "preview": "or ensuring that the verification process is completed within the prescribed timeline. 6. IMPORTANT INSTRUCTIONS FOR STUDENTS Students are advised to carefully "
+      }
+    ]
+  },
+  {
+    "id": "exam-048",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "What is the fee for revaluation or re-checking of answer sheets?",
+    "answerable": false,
+    "topScore": 0.692,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.692,
+        "chunkIndex": 5,
+        "preview": "Administrative Dues Students must clear outstanding academic and administrative dues with their respective colleges before their examination forms are approved."
+      },
+      {
+        "rank": 2,
+        "score": 0.639,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 3,
+        "score": 0.624,
+        "chunkIndex": 6,
+        "preview": "Regular late fee: ₹200. ● Super late fee: ₹500. The applicable late fee will be charged in addition to the regular examination fee. All payments must be complet"
+      },
+      {
+        "rank": 4,
+        "score": 0.623,
+        "chunkIndex": 16,
+        "preview": "ctions may result in the rejection of examination forms or other administrative consequences as per applicable university regulations."
+      },
+      {
+        "rank": 5,
+        "score": 0.613,
+        "chunkIndex": 9,
+        "preview": "ever applicable. ● Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible. Step 6: Pay Examination Fees Afte"
+      },
+      {
+        "rank": 6,
+        "score": 0.61,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 7,
+        "score": 0.608,
+        "chunkIndex": 11,
+        "preview": "supervisors. 10.3 Unfair Means Any student found engaging in examination malpractice, impersonation, copying, or unauthorized communication may face disciplinar"
+      },
+      {
+        "rank": 8,
+        "score": 0.603,
+        "chunkIndex": 3,
+        "preview": "equests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities. 2. ELIGIBILITY CRITERIA F"
+      },
+      {
+        "rank": 9,
+        "score": 0.603,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 10,
+        "score": 0.6,
+        "chunkIndex": 8,
+        "preview": "nd subject names. If any discrepancy is identified, students must immediately contact their respective college examination department. Step 4: Select Examinatio"
+      }
+    ]
+  },
+  {
+    "id": "exam-049",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "On exactly which date will the hall tickets be released on the portal?",
+    "answerable": false,
+    "topScore": 0.685,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.685,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      },
+      {
+        "rank": 2,
+        "score": 0.66,
+        "chunkIndex": 9,
+        "preview": "ntry to the examination hall may be restricted after the commencement of the examination, according to applicable university regulations. 9. HALL TICKET AND DOC"
+      },
+      {
+        "rank": 3,
+        "score": 0.651,
+        "chunkIndex": 13,
+        "preview": "ng for the examination. 7. EXAMINATION HALL TICKET AND EXAMINATION DAY GUIDELINES Students must follow the prescribed examination-day guidelines. 1. Students mu"
+      },
+      {
+        "rank": 4,
+        "score": 0.647,
+        "chunkIndex": 12,
+        "preview": "case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact t"
+      },
+      {
+        "rank": 5,
+        "score": 0.635,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 6,
+        "score": 0.625,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 7,
+        "score": 0.623,
+        "chunkIndex": 2,
+        "preview": "form submission 15 November 2026 Last date for submission without late fee 25 November 2026 Submission with late fee of ₹200 26–30 November 2026 Submission with"
+      },
+      {
+        "rank": 8,
+        "score": 0.621,
+        "chunkIndex": 10,
+        "preview": "tion Centre Updates Any changes to examination centres will be communicated through the official university website and college examination departments. Student"
+      },
+      {
+        "rank": 9,
+        "score": 0.617,
+        "chunkIndex": 9,
+        "preview": "e evaluation. 7. UNIVERSITY EXAMINATION SCHEDULE University examinations will be conducted at the end of each semester. The examination schedule will be announc"
+      },
+      {
+        "rank": 10,
+        "score": 0.616,
+        "chunkIndex": 4,
+        "preview": "15 December examinations 2026 Expected declaration of results January 2027 All colleges must ensure that the prescribed number of teaching days is completed bef"
+      }
+    ]
+  },
+  {
+    "id": "exam-050",
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "question": "What time do the examinations start each day and how long is each paper?",
+    "answerable": false,
+    "topScore": 0.689,
+    "aboveThreshold": 10,
+    "facts": [],
+    "recallAtK": {},
+    "fullHitAtK": {},
+    "prodRecall": null,
+    "prodFullHit": null,
+    "mrr": null,
+    "chunks": [
+      {
+        "rank": 1,
+        "score": 0.689,
+        "chunkIndex": 7,
+        "preview": "Strategic Management 10:00 AM – 1:00 PM 1 December 2026 MBA-302 Financial Management 10:00 AM – 1:00 PM 4 December 2026 MBA-303 Marketing Management 10:00 AM – "
+      },
+      {
+        "rank": 2,
+        "score": 0.68,
+        "chunkIndex": 8,
+        "preview": "formation Technology 17–21 November 2026 BCA 18–22 November 2026 MCA 19–23 November 2026 MBA 20–24 November 2026 Students must contact their departmental examin"
+      },
+      {
+        "rank": 3,
+        "score": 0.655,
+        "chunkIndex": 6,
+        "preview": "agement Systems 10:00 AM – 1:00 PM 30 November 2026 MCA-302 Advanced Java Programming 10:00 AM – 1:00 PM 4 December 2026 MCA-303 Software Project Management 10:"
+      },
+      {
+        "rank": 4,
+        "score": 0.651,
+        "chunkIndex": 10,
+        "preview": "ect-wise examination dates. Any discrepancy must be reported to the respective college examination department immediately. Students without valid examination au"
+      },
+      {
+        "rank": 5,
+        "score": 0.648,
+        "chunkIndex": 3,
+        "preview": "Information and Cyber Security 10:00 AM – 1:00 PM 9 December 2026 PEC-705 Elective I – Data Science 10:00 AM – 1:00 PM Important Instructions: 1. Students must "
+      },
+      {
+        "rank": 6,
+        "score": 0.648,
+        "chunkIndex": 13,
+        "preview": "ng for the examination. 7. EXAMINATION HALL TICKET AND EXAMINATION DAY GUIDELINES Students must follow the prescribed examination-day guidelines. 1. Students mu"
+      },
+      {
+        "rank": 7,
+        "score": 0.646,
+        "chunkIndex": 2,
+        "preview": "sity The examinations will be conducted at designated examination centres approved by the university. Students must carry their valid hall tickets and college i"
+      },
+      {
+        "rank": 8,
+        "score": 0.646,
+        "chunkIndex": 4,
+        "preview": "mation Technology Semester: Semester V Date Subject Code Subject Name Examination Time 26 November 2026 IT-501 Database Management Systems 10:00 AM – 1:00 PM 30"
+      },
+      {
+        "rank": 9,
+        "score": 0.642,
+        "chunkIndex": 5,
+        "preview": "Subject Name Examination Time 25 November 2026 BCA-501 Java Programming 2:00 PM – 5:00 PM 29 November 2026 BCA-502 Data Structures 2:00 PM – 5:00 PM 3 December "
+      },
+      {
+        "rank": 10,
+        "score": 0.639,
+        "chunkIndex": 9,
+        "preview": "nts requiring additional time may submit their forms with the applicable late fee until 30 November 2026, subject to the relevant examination notification. 5.3 "
+      }
+    ]
+  }
+]

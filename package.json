@@ -8,6 +8,7 @@
     "dev": "tsx watch src/server.ts",
     "build": "npx prisma generate && tsc",
     "start": "node dist/server.js",
+    "eval:retrieval": "tsx src/evals/evaluators/eval-retriever.ts",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],

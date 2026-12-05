@@ -1,0 +1,1082 @@
+
+{
+  "dataset_name": "uniassist_winter_exam_2026_eval",
+  "version": "1.0",
+  "source_document": {
+    "name": "Winter Semester Examination 2026 Notification",
+    "description": "Evaluation dataset derived exclusively from the uploaded sample PDF. The source document has not been independently verified as an official university notification.",
+    "document_id": "b59ad0fe-742f-41fb-a476-10e85fec1cb9"
+  },
+  "total_questions": 50,
+  "distribution": {
+    "factual": 15,
+    "multi_hop": 15,
+    "numerical": 10,
+    "unanswerable": 10
+  },
+  "questions": [
+    {
+      "id": "exam-001",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "What is the last date to submit the examination form without a late fee?",
+      "expected_answer": "25 November 2026.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Last date for submission without late fee 25 November 2026" }
+        ],
+        "reasoning": "The schedule table explicitly lists this date as the last date without a late fee.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-002",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "When does the online examination form submission start?",
+      "expected_answer": "15 November 2026.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Commencement of online examination form submission 15 November 2026" }
+        ],
+        "reasoning": "The schedule table gives the commencement date of online form submission.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-003",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "What is the examination fee for an undergraduate regular student?",
+      "expected_answer": "₹1,200.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 3, "text": "Undergraduate – Regular Examination ₹1,200" }
+        ],
+        "reasoning": "The fee table lists ₹1,200 for the Undergraduate – Regular Examination category.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-004",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "How much is the fee for a backlog examination?",
+      "expected_answer": "₹800 per subject.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "Backlog Examination ₹800 per subject" }
+        ],
+        "reasoning": "The fee table states the backlog fee on a per-subject basis.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-005",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "How should I pay my examination fees?",
+      "expected_answer": "Through the university's authorized online payment gateway. Students should not pay through unauthorized websites, third-party applications, or individuals claiming to represent the university.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "All payments must be completed through the university's authorized online payment gateway. Students are advised not to make payments through unauthorized websites, third-party applications, or individuals claiming to represent the university." }
+        ],
+        "reasoning": "The fee section specifies the authorized payment channel and warns against others.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-006",
+      "category": "factual",
+      "difficulty": "medium",
+      "question": "At what point is my examination form considered successfully submitted?",
+      "expected_answer": "Only after the payment transaction is completed and the system generates a payment receipt.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "The examination form will be considered successfully submitted only after the payment transaction is completed and the system generates a payment receipt." }
+        ],
+        "reasoning": "The document defines successful submission as requiring both completed payment and a system-generated receipt.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-007",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "What do I need to log in to the examination portal to fill the form?",
+      "expected_answer": "The university-provided student credentials, including a valid PRN (Permanent Registration Number) and other required authentication details.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "Log in using the university-provided student credentials. Students must enter their valid PRN (Permanent Registration Number) and other required authentication details." }
+        ],
+        "reasoning": "Step 2 of the procedure describes the login requirements.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-008",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "Which documents might I have to upload while submitting the exam form?",
+      "expected_answer": "Depending on the examination category: a recent passport-size photograph, student identity card, previous semester marksheet (wherever applicable), and relevant eligibility or exemption documents (if required). All uploads must be clear and legible.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 5, "text": "Students may be required to upload the following documents, depending on their examination category: Recent passport-size photograph. Student identity card. Previous semester marksheet, wherever applicable. Relevant eligibility or exemption documents, if required. All uploaded documents must be clear and legible." }
+        ],
+        "reasoning": "Step 5 lists the documents that may be required.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-009",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "How early should I reach the examination centre before the exam starts?",
+      "expected_answer": "At least 30 minutes before the scheduled commencement of the examination.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 7, "text": "Students should report to the examination centre at least 30 minutes before the scheduled commencement of the examination." }
+        ],
+        "reasoning": "Examination-day guideline 3 states the reporting time.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-010",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "Can I take my mobile phone or smartwatch into the examination hall?",
+      "expected_answer": "No. Electronic devices, mobile phones, smartwatches, and other prohibited materials are not permitted inside the examination hall.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 7, "text": "Electronic devices, mobile phones, smartwatches, and other prohibited materials are not permitted inside the examination hall." }
+        ],
+        "reasoning": "Examination-day guideline 5 explicitly prohibits these items.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-011",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "Where will I be able to download my hall ticket?",
+      "expected_answer": "Through the university examination portal, before the commencement of the examinations.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 7, "text": "Hall tickets will be made available through the university examination portal before the commencement of examinations." }
+        ],
+        "reasoning": "Section 6.6 states where and roughly when hall tickets are made available.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-012",
+      "category": "factual",
+      "difficulty": "easy",
+      "question": "Whom should I approach first if I have an examination-related problem?",
+      "expected_answer": "The respective college examination department.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 7, "text": "For examination-related issues, students should first approach their respective college examination departments." }
+        ],
+        "reasoning": "Section 8 names the first point of contact.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-013",
+      "category": "factual",
+      "difficulty": "medium",
+      "question": "Money was deducted from my account but the payment failed. What should I do?",
+      "expected_answer": "Retain the transaction reference number and contact the university payment support department.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 6, "text": "In case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact the university payment support department." }
+        ],
+        "reasoning": "Section 6.4 covers unsuccessful transactions where the amount was debited.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-014",
+      "category": "factual",
+      "difficulty": "medium",
+      "question": "When is the examination timetable expected to be released?",
+      "expected_answer": "12 December 2026 (expected, tentative, and subject to revision by the university).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Expected release of examination timetable 12 December 2026" },
+          { "page": 2, "text": "Students should note that the examination dates mentioned above are tentative and may be revised by the university if necessary." }
+        ],
+        "reasoning": "The schedule lists 12 December 2026 as the expected release date, and the document states the dates are tentative.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-015",
+      "category": "factual",
+      "difficulty": "medium",
+      "question": "What happens if my attendance is below what the university requires?",
+      "expected_answer": "The student may not be permitted to appear for the examination unless they receive an applicable exemption under university regulations.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 3, "text": "Students falling short of the prescribed attendance requirements may not be permitted to appear for the examination unless they receive an applicable exemption under university regulations." }
+        ],
+        "reasoning": "Section 2.2 states the consequence of an attendance shortfall and the exemption route.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-016",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "I am an undergraduate regular student and I submit my form on 28 November 2026. How much do I have to pay in total?",
+      "expected_answer": "₹1,400 (₹1,200 regular UG fee + ₹200 late fee).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Submission with late fee of ₹200 26–30 November 2026" },
+          { "page": 3, "text": "Undergraduate – Regular Examination ₹1,200" },
+          { "page": 4, "text": "The applicable late fee will be charged in addition to the regular examination fee." }
+        ],
+        "reasoning": "28 November falls in the 26–30 November late-fee window (₹200). The UG regular fee is ₹1,200 and the late fee is charged in addition: 1,200 + 200 = 1,400.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-017",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "How much would a postgraduate regular student pay if they submit the form on 3 December 2026?",
+      "expected_answer": "₹2,000 (₹1,500 regular PG fee + ₹500 super late fee).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Submission with super late fee of ₹500 1–5 December 2026" },
+          { "page": 3, "text": "Postgraduate – Regular Examination ₹1,500" },
+          { "page": 4, "text": "The applicable late fee will be charged in addition to the regular examination fee." }
+        ],
+        "reasoning": "3 December falls in the 1–5 December super late window (₹500). Adding it to the PG regular fee of ₹1,500 gives 1,500 + 500 = 2,000.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-018",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "A backlog student wants to appear in 3 subjects and submits the form on 24 November 2026. What is the total fee?",
+      "expected_answer": "₹2,400 (3 subjects × ₹800), with no late fee.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Last date for submission without late fee 25 November 2026" },
+          { "page": 4, "text": "Backlog Examination ₹800 per subject" }
+        ],
+        "reasoning": "24 November is on or before 25 November, so no late fee applies. The backlog fee is ₹800 per subject: 3 × 800 = 2,400.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-019",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "If I submit my form on 2 December 2026, which late fee category applies and how much is the late fee?",
+      "expected_answer": "The super late fee category applies (submission period 1–5 December 2026), and the late fee is ₹500, charged in addition to the regular examination fee.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Submission with super late fee of ₹500 1–5 December 2026" },
+          { "page": 4, "text": "Super late fee: ₹500." },
+          { "page": 4, "text": "The applicable late fee will be charged in addition to the regular examination fee." }
+        ],
+        "reasoning": "2 December lies in the 1–5 December window, which carries the ₹500 super late fee on top of the regular fee.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-020",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "My admission and registration records seem incomplete. Can I directly submit the examination form, or what must I do first?",
+      "expected_answer": "Not directly. Students must satisfy the eligibility requirements before submitting the form, and students with incomplete admission or registration records must first contact their college administration.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Students must satisfy the following eligibility requirements before submitting their examination forms." },
+          { "page": 3, "text": "Students whose admission or registration records are incomplete must contact their college administration before submitting the examination form." }
+        ],
+        "reasoning": "Eligibility must be met before submission, and section 2.1 directs students with incomplete records to the college administration first.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-021",
+      "category": "multi_hop",
+      "difficulty": "hard",
+      "question": "I noticed a wrong subject on the portal while filling my form. Whom should I contact and by when must a correction request be submitted?",
+      "expected_answer": "Contact the respective college examination department immediately. Correction requests for subject selection must be submitted to the college examination department before the final verification deadline. The notice does not give a separate date for the final verification deadline.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 5, "text": "If any discrepancy is identified, students must immediately contact their respective college examination department." },
+          { "page": 7, "text": "Requests for corrections in personal details, subject selection, or examination category must be submitted to the respective college examination department before the final verification deadline." }
+        ],
+        "reasoning": "Step 3 says to contact the college examination department immediately on a discrepancy, and section 6.5 says correction requests go to the same department before the final verification deadline.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-022",
+      "category": "multi_hop",
+      "difficulty": "hard",
+      "question": "During which dates do colleges verify examination forms, and by when must they forward the verified forms to the university?",
+      "expected_answer": "The schedule lists college verification from 6 to 10 December 2026. A separate instruction says verified forms must be forwarded before 10 December 2026. These statements create a date ambiguity in the notification, so the exact operational deadline should be confirmed with the university.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Verification of examination forms by colleges 6–10 December 2026" },
+          { "page": 6, "text": "Forward verified examination forms to the university before 10 December 2026." }
+        ],
+        "reasoning": "The schedule gives the verification window and the college duties list gives the forwarding deadline. The forwarding deadline falls before the final day of the stated verification window, creating an inconsistency that should be surfaced rather than silently resolved.",
+        "evidence_count": 2,
+        "source_ambiguity": true
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-023",
+      "category": "multi_hop",
+      "difficulty": "hard",
+      "question": "My payment shows as pending and the amount has been debited. Is my form submitted, and what should I do?",
+      "expected_answer": "No. A form counts as successfully submitted only after payment is completed and a receipt is generated, and a failed or pending transaction must not be treated as successful submission. Since the amount was debited, retain the transaction reference number and contact the university payment support department.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "The examination form will be considered successfully submitted only after the payment transaction is completed and the system generates a payment receipt." },
+          { "page": 6, "text": "A failed or pending transaction should not be treated as successful submission." },
+          { "page": 6, "text": "In case of a duplicate payment or unsuccessful transaction where the amount has been debited, students should retain the transaction reference number and contact the university payment support department." }
+        ],
+        "reasoning": "Combines the definition of successful submission, the rule on pending transactions, and the procedure for debited-but-unsuccessful payments.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-024",
+      "category": "multi_hop",
+      "difficulty": "hard",
+      "question": "I have pending backlog subjects from earlier semesters. Am I allowed to apply for them, and how do I select them in the form?",
+      "expected_answer": "Yes, students with pending backlog subjects may apply for the applicable backlog examinations, subject to the university's examination rules. In the form, backlog students select the applicable pending subjects according to university records.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 3, "text": "Students having pending backlog subjects from previous semesters may apply for the applicable backlog examinations, subject to the university's examination rules." },
+          { "page": 5, "text": "Regular students should verify their current semester subjects, while backlog students should select the applicable pending subjects according to university records." }
+        ],
+        "reasoning": "Eligibility (section 2.4) is combined with the subject-selection instruction (Step 4).",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-025",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "Where do I get my hall ticket, and what must I carry to the examination centre?",
+      "expected_answer": "Download the hall ticket from the university examination portal (available before the examinations begin). Carry a printed or digitally accessible copy of the hall ticket and a valid college identity card.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 7, "text": "Hall tickets will be made available through the university examination portal before the commencement of examinations." },
+          { "page": 7, "text": "Students must carry a printed or digitally accessible copy of their university hall ticket." },
+          { "page": 7, "text": "A valid college identity card must be carried to the examination centre." }
+        ],
+        "reasoning": "The portal source comes from section 6.6; the items to carry come from examination-day guidelines 1 and 2.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-026",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "If the university changes the examination dates, how will students be informed?",
+      "expected_answer": "The listed dates are tentative and may be revised. Any modifications will be communicated through an official university notification or subsequent official notifications.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Students should note that the examination dates mentioned above are tentative and may be revised by the university if necessary. Any modifications will be communicated through an official university notification." },
+          { "page": 8, "text": "Any amendments will be communicated through subsequent official notifications." }
+        ],
+        "reasoning": "Both the schedule section and the general provisions state that changes will be communicated through official notifications.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-027",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "What is the reporting-time rule for the exam centre, and what can happen if I arrive late?",
+      "expected_answer": "Students should report at least 30 minutes before the scheduled commencement. Students arriving late may be denied entry in accordance with the applicable examination regulations.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 7, "text": "Students should report to the examination centre at least 30 minutes before the scheduled commencement of the examination." },
+          { "page": 7, "text": "Students arriving late may be denied entry in accordance with the applicable examination regulations." }
+        ],
+        "reasoning": "Combines the reporting-time guideline with the consequence for late arrival.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-028",
+      "category": "multi_hop",
+      "difficulty": "medium",
+      "question": "What documents may I need to upload in the form, and what should I do with the submission receipt afterwards?",
+      "expected_answer": "Depending on the examination category, upload a passport-size photograph, student identity card, previous semester marksheet (where applicable), and eligibility or exemption documents (if required). After successful payment, download and retain the submission receipt until the completion of the examination process.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 5, "text": "Students may be required to upload the following documents, depending on their examination category: Recent passport-size photograph. Student identity card. Previous semester marksheet, wherever applicable. Relevant eligibility or exemption documents, if required." },
+          { "page": 5, "text": "After successful payment, students must download and retain the examination form submission receipt. The receipt should be preserved until the completion of the examination process." }
+        ],
+        "reasoning": "Combines Step 5 (documents) and Step 7 (receipt retention).",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-029",
+      "category": "multi_hop",
+      "difficulty": "hard",
+      "question": "I missed the 25 November deadline. Can I still submit the form, and can I ask for a deadline extension?",
+      "expected_answer": "Yes, the schedule still allows submission with a ₹200 late fee from 26 to 30 November 2026 and with a ₹500 super late fee from 1 to 5 December 2026. Deadline extension requests will not ordinarily be entertained unless specifically approved by the university examination authorities.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Submission with late fee of ₹200 26–30 November 2026" },
+          { "page": 2, "text": "Submission with super late fee of ₹500 1–5 December 2026" },
+          { "page": 2, "text": "No requests for deadline extensions will ordinarily be entertained unless specifically approved by the university examination authorities." }
+        ],
+        "reasoning": "Late submission windows exist in the schedule, but separate extension requests are ordinarily not entertained.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": false,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-030",
+      "category": "multi_hop",
+      "difficulty": "hard",
+      "question": "A repeater student submits the examination form on 27 November 2026. What total amount must they pay?",
+      "expected_answer": "₹1,200 (₹1,000 repeater fee + ₹200 late fee).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Submission with late fee of ₹200 26–30 November 2026" },
+          { "page": 4, "text": "Repeater Examination ₹1,000" },
+          { "page": 4, "text": "The applicable late fee will be charged in addition to the regular examination fee." }
+        ],
+        "reasoning": "27 November is in the ₹200 late-fee window. The repeater fee is ₹1,000, and the late fee is added: 1,000 + 200 = 1,200.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-031",
+      "category": "numerical",
+      "difficulty": "easy",
+      "question": "How much more is the postgraduate regular examination fee than the undergraduate regular examination fee?",
+      "expected_answer": "₹300 (₹1,500 − ₹1,200).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 3, "text": "Undergraduate – Regular Examination ₹1,200" },
+          { "page": 3, "text": "Postgraduate – Regular Examination ₹1,500" }
+        ],
+        "reasoning": "1,500 − 1,200 = 300.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-032",
+      "category": "numerical",
+      "difficulty": "easy",
+      "question": "What is the total backlog examination fee for 4 subjects, assuming no late fee?",
+      "expected_answer": "₹3,200 (4 × ₹800).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "Backlog Examination ₹800 per subject" }
+        ],
+        "reasoning": "4 × 800 = 3,200.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-033",
+      "category": "numerical",
+      "difficulty": "easy",
+      "question": "What would the practical examination fee amount to for 5 subjects?",
+      "expected_answer": "₹1,500 (5 × ₹300).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "Practical Examination ₹300 per subject" }
+        ],
+        "reasoning": "5 × 300 = 1,500.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-034",
+      "category": "numerical",
+      "difficulty": "easy",
+      "question": "What is the difference between the super late fee and the regular late fee?",
+      "expected_answer": "₹300 (₹500 − ₹200).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "Regular late fee: ₹200." },
+          { "page": 4, "text": "Super late fee: ₹500." }
+        ],
+        "reasoning": "500 − 200 = 300.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-035",
+      "category": "numerical",
+      "difficulty": "medium",
+      "question": "For how many days (counting both the first and last date) is submission allowed with the ₹200 late fee?",
+      "expected_answer": "5 days (26, 27, 28, 29 and 30 November 2026).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Submission with late fee of ₹200 26–30 November 2026" }
+        ],
+        "reasoning": "Counting 26 to 30 November inclusive gives 30 − 26 + 1 = 5 days.",
+        "evidence_count": 1
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-036",
+      "category": "numerical",
+      "difficulty": "hard",
+      "question": "How many days elapse between the expected commencement and expected completion of examinations?",
+      "expected_answer": "31 days between 15 December 2026 and 15 January 2027. Counting both the first and last dates gives 32 calendar days. Both dates are expected/tentative.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Expected commencement of examinations 15 December 2026" },
+          { "page": 2, "text": "Expected completion of examinations 15 January 2027" },
+          { "page": 2, "text": "Students should note that the examination dates mentioned above are tentative and may be revised by the university if necessary." }
+        ],
+        "reasoning": "The elapsed date difference from 15 December 2026 to 15 January 2027 is 31 days. Counting both endpoint dates gives 32 calendar days. The dates are tentative.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-037",
+      "category": "numerical",
+      "difficulty": "hard",
+      "question": "A backlog student paid ₹2,600 in total after submitting in the 26–30 November window. For how many subjects did they register?",
+      "expected_answer": "3 subjects. Subtract the ₹200 late fee: 2,600 − 200 = 2,400, then 2,400 ÷ 800 = 3.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Submission with late fee of ₹200 26–30 November 2026" },
+          { "page": 4, "text": "Backlog Examination ₹800 per subject" },
+          { "page": 4, "text": "The applicable late fee will be charged in addition to the regular examination fee." }
+        ],
+        "reasoning": "The ₹200 late fee is added on top of the examination fee. Removing it leaves ₹2,400, which at ₹800 per subject equals 3 subjects.",
+        "evidence_count": 3
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-038",
+      "category": "numerical",
+      "difficulty": "medium",
+      "question": "How many days are there between the expected release of the timetable and the expected start of the examinations?",
+      "expected_answer": "3 days (12 December 2026 to 15 December 2026). Both dates are expected/tentative.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Expected release of examination timetable 12 December 2026" },
+          { "page": 2, "text": "Expected commencement of examinations 15 December 2026" }
+        ],
+        "reasoning": "15 − 12 = 3 days.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-039",
+      "category": "numerical",
+      "difficulty": "medium",
+      "question": "How much more does a backlog student registering for 2 subjects pay than a repeater student, ignoring late fees?",
+      "expected_answer": "₹600 (2 × ₹800 = ₹1,600, minus the ₹1,000 repeater fee).",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 4, "text": "Backlog Examination ₹800 per subject" },
+          { "page": 4, "text": "Repeater Examination ₹1,000" }
+        ],
+        "reasoning": "2 × 800 = 1,600; 1,600 − 1,000 = 600.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-040",
+      "category": "numerical",
+      "difficulty": "hard",
+      "question": "Counting from commencement of form submission through the end of the super late period, how many calendar days is the form submission process open (inclusive)?",
+      "expected_answer": "21 days: 15–30 November 2026 is 16 days, plus 1–5 December 2026 is 5 days, which equals 21.",
+      "answerable": true,
+      "ground_truth": {
+        "evidence": [
+          { "page": 2, "text": "Commencement of online examination form submission 15 November 2026" },
+          { "page": 2, "text": "Submission with super late fee of ₹500 1–5 December 2026" }
+        ],
+        "reasoning": "15 to 30 November inclusive is 16 days (30 − 15 + 1). 1 to 5 December inclusive is 5 days. Total 16 + 5 = 21.",
+        "evidence_count": 2
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": true,
+        "requires_calculation": true,
+        "expected_abstention": false
+      }
+    },
+    {
+      "id": "exam-041",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "What is the subject-wise examination timetable for the Winter Semester Examination 2026?",
+      "expected_answer": "The provided document does not specify a subject-wise timetable. It only gives an expected timetable release date and the expected overall examination period.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "The notification gives only an expected release date for the timetable and overall exam dates, with no subject-wise schedule.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-042",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "Which examination centre will be allotted to students of Bharati Vidyapeeth's College of Engineering?",
+      "expected_answer": "The provided document does not specify examination centres or centre allocation for any college.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "The document refers to the examination centre only generally and gives no centre names or allocation details.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-043",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "How many days will it take to get a refund if I pay the examination fee twice by mistake?",
+      "expected_answer": "The provided document does not specify a refund policy or refund timeline. It only says to retain the transaction reference number and contact the university payment support department.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "Section 6.4 gives the contact step for duplicate payments but states no refund timeline or refund policy.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-044",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "When will the results of the Winter Semester Examination 2026 be declared?",
+      "expected_answer": "The provided document does not specify a result declaration date.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "The schedule ends at the expected completion of examinations and contains no result-related date.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-045",
+      "category": "unanswerable",
+      "difficulty": "hard",
+      "question": "What is the minimum attendance percentage required to be eligible for the examination?",
+      "expected_answer": "The provided document does not specify a minimum attendance percentage. It only says students must meet the minimum attendance requirements prescribed by the university and their departments.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "Section 2.2 mentions attendance requirements but gives no numerical threshold. This question is topically close to retrievable content, so it tests hallucination resistance.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-046",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "What is the university examination helpline number?",
+      "expected_answer": "The provided document does not specify an examination helpline number.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "No examination helpline number is provided in the uploaded document. The contact section gives only the office name, location and official website.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-047",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "What is the maximum file size and the required image format for the passport-size photograph upload?",
+      "expected_answer": "The provided document does not specify a file size limit or image format. It only states that uploaded documents must be clear and legible.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "Step 5 lists the photograph as a required upload but gives no size or format specification.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-048",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "What is the fee for revaluation or re-checking of answer sheets?",
+      "expected_answer": "The provided document does not specify any revaluation or re-checking fee or procedure.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "The fee table covers only regular, backlog, repeater and practical examinations, plus late fees. Revaluation is not mentioned.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-049",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "On exactly which date will the hall tickets be released on the portal?",
+      "expected_answer": "The provided document does not specify an exact hall ticket release date. It only says hall tickets will be made available through the examination portal before the commencement of examinations.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "Section 6.6 gives only a relative timing (before commencement) and no specific date.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    },
+    {
+      "id": "exam-050",
+      "category": "unanswerable",
+      "difficulty": "medium",
+      "question": "What time do the examinations start each day and how long is each paper?",
+      "expected_answer": "The provided document does not specify daily examination start times or the duration of papers.",
+      "answerable": false,
+      "ground_truth": {
+        "evidence": [],
+        "reasoning": "The notification gives only overall expected exam dates and reporting-time guidance, with no daily timings or paper durations.",
+        "evidence_count": 0
+      },
+      "evaluation": {
+        "requires_retrieval": true,
+        "requires_reasoning": false,
+        "requires_calculation": false,
+        "expected_abstention": true
+      }
+    }
+  ]
+}
